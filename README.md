@@ -84,7 +84,7 @@
 ### 测试接口（GET）
 
 ```
-https://proxy.layzz.cn/lyz/getAnalyse?token=uuic-qackd-fga-test&link={视频链接}
+https://proxy.layzz.cn/lyz/getAnalyse?token=uuic-qackd-fga-yuanhua-test&link={视频链接}
 ```
 
 ### 正式接口（POST）
@@ -101,7 +101,7 @@ https://proxy.layzz.cn/lyz/platAnalyse/
 
 | 参数名 | 必选 | 类型 | 说明 | 示例 |
 |-------|------|------|------|------|
-| token | 是 | string | 认证标识 | `uuic-qackd-fga-test` |
+| token | 是 | string | 认证标识 | `uuic-qackd-fga-yuanhua-test` |
 | link | 是 | string | 视频连接 | `https://v.douyin.com/iAEnSFyg` |
 
 ### 参数说明
@@ -191,7 +191,7 @@ application/x-www-form-urlencoded
 ### 1. GET 请求示例（测试用）
 
 ```bash
-curl "https://proxy.layzz.cn/lyz/getAnalyse?token=uuic-qackd-fga-test&link=https://v.douyin.com/iAEnSFyg"
+curl "https://proxy.layzz.cn/lyz/getAnalyse?token=uuic-qackd-fga-yuanhua-test&link=https://v.douyin.com/iAEnSFyg"
 ```
 
 ### 2. POST 请求示例（推荐）
@@ -203,7 +203,7 @@ import requests
 
 url = "https://proxy.layzz.cn/lyz/platAnalyse/"
 data = {
-    "token": "uuic-qackd-fga-test",
+    "token": "uuic-qackd-fga-yuanhua-test",
     "link": "https://v.douyin.com/iAEnSFyg"
 }
 
@@ -226,7 +226,7 @@ const axios = require('axios');
 
 const url = 'https://proxy.layzz.cn/lyz/platAnalyse/';
 const data = new URLSearchParams({
-  token: 'uuic-qackd-fga-test',
+  token: 'uuic-qackd-fga-yuanhua-test',
   link: 'https://v.douyin.com/iAEnSFyg'
 });
 
@@ -254,7 +254,7 @@ axios.post(url, data)
 
 $url = 'https://proxy.layzz.cn/lyz/platAnalyse/';
 $data = [
-    'token' => 'uuic-qackd-fga-test',
+    'token' => 'uuic-qackd-fga-yuanhua-test',
     'link' => 'https://v.douyin.com/iAEnSFyg'
 ];
 
@@ -290,7 +290,7 @@ public class VideoAnalyse {
         OkHttpClient client = new OkHttpClient();
         
         RequestBody formBody = new FormBody.Builder()
-                .add("token", "uuic-qackd-fga-test")
+                .add("token", "uuic-qackd-fga-yuanhua-test")
                 .add("link", "https://v.douyin.com/iAEnSFyg")
                 .build();
         
@@ -350,7 +350,7 @@ public class VideoAnalyse {
 
 ### 3. Token 使用
 
-- 测试环境使用：`uuic-qackd-fga-test`
+- 测试环境使用：`uuic-qackd-fga-yuanhua-test`
 - 正式环境需要联系作者获取正式 token
 
 ### 4. 视频地址有效期
